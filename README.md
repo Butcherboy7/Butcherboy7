@@ -1,13 +1,13 @@
 <a href="https://butcherboy7.github.io">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="Mohammed Abdullah. Third-year CSE student in Hyderabad, looking for a paid internship." width="100%">
+  <img src="assets/header-light.png" alt="Mohammed Abdullah. Third-year CSE student in Hyderabad, looking for an internship or full-time job." width="100%">
 </picture>
 </a>
 
 **[Portfolio](https://butcherboy7.github.io)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/mohammed-abdullah-40b419321)** &nbsp;·&nbsp; **[uzair042005@gmail.com](mailto:uzair042005@gmail.com)**
 
-I'm looking for a paid software internship and I can work full time. Remote, Hyderabad, or I can move.
+I'm looking for a software internship or a full-time job, and I can start now. Remote, Hyderabad, or I can move.
 
 ## Projects
 
